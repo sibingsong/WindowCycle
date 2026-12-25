@@ -1,0 +1,4 @@
+.build/
+.swiftpm/
+WindowCycle.app/
+.DS_Store
